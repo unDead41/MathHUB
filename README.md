@@ -10,7 +10,7 @@ Teroka kebarangkalian mudah dalam Bahasa Melayu atau Inggeris. Mulakan dengan em
 
 - [Simulasi syiling dan dadu](https://undead41.github.io/MathHUB/#/lab)
 - [Bank 24 soalan dengan petunjuk](https://undead41.github.io/MathHUB/#/bank)
-- [Lawan AI pada tiga aras](https://undead41.github.io/MathHUB/#/duel)
+- [Lawan AI](https://undead41.github.io/MathHUB/#/duel) — pilih aras dan 3, 5 atau 10 soalan. Semak jalan kerja selepas menjawab dan [lihat rekod perlawanan](https://undead41.github.io/MathHUB/#/progress?section=duel).
 - [Kuiz Bab 13](https://undead41.github.io/MathHUB/#/quiz)
 
 Mod tetamu menyimpan kemajuan dalam pelayar semasa. Gunakan pelayar yang menyokong WebGL 2 untuk paparan 3D.
