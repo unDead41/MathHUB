@@ -1,0 +1,18 @@
+<img src="icons/Icon-192.png" width="60" alt="MathHUB">
+
+# MathHUB
+
+**Matematik KSSM · Tingkatan 2 · Bab 13**
+
+[Buka MathHUB](https://undead41.github.io/MathHUB/)
+
+Teroka kebarangkalian mudah dalam Bahasa Melayu atau Inggeris. Mulakan dengan empat modul berpandu, uji ramalan melalui simulasi, kemudian semak pemahaman dengan kuiz.
+
+- [Simulasi syiling dan dadu](https://undead41.github.io/MathHUB/#/lab)
+- [Bank 24 soalan dengan petunjuk](https://undead41.github.io/MathHUB/#/bank)
+- [Lawan AI pada tiga aras](https://undead41.github.io/MathHUB/#/duel)
+- [Kuiz Bab 13](https://undead41.github.io/MathHUB/#/quiz)
+
+Mod tetamu menyimpan kemajuan dalam pelayar semasa. Gunakan pelayar yang menyokong WebGL 2 untuk paparan 3D.
+
+Repositori ini mengandungi binaan web untuk GitHub Pages.
