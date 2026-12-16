@@ -111431,7 +111431,7 @@ if(a7==null)a7=A.bA(a7)
 d=b1.a0(j).r.f.a
 c=B.b4.h(0,d)
 d=(c==null?d:c)==="en"?"Original formula":"Formula asal"
-B.b.A(e,A.a([A.a2(d,b0,b0,b0,b0,b0,A.ag(15,A.q(b1).ax.b,1.35,b0,680),b0,b0,b0),new A.m9(a5,a7,19,b0,b0)],l))}d=f.a
+B.b.A(e,A.a([A.a2(d,b0,b0,b0,b0,b0,A.ag(15,A.q(b1).ax.b,1.35,b0,680),b0,b0,b0),new A.m9("\\boldsymbol{"+A.l(a5)+"}",a7,19,b0,b0)],l))}d=f.a
 c=f.b
 b=b1.a0(j).r.f.a
 a=B.b4.h(0,b)
