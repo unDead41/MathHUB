@@ -202,9 +202,12 @@
       description.dataset.ms = description.content;
       const contrast = matchMedia('(prefers-contrast: more)').matches;
       splash.classList.toggle('contrast', contrast);
+      const platform = navigator.userAgentData?.platform || navigator.platform;
+      splash.dataset.motion = /^Win/i.test(platform) ? 'full' : 'system';
       try {
         // Match LearningStore's SharedPreferences before Flutter is ready.
-        splash.dataset.motion = JSON.parse(localStorage.getItem('flutter.mathhub.motion')) || 'system';
+        const motion = JSON.parse(localStorage.getItem('flutter.mathhub.motion'));
+        if (['system', 'full', 'reduced'].includes(motion)) splash.dataset.motion = motion;
         splash.classList.toggle('dark', localStorage.getItem('flutter.mathhub.dark') === 'true');
         splash.classList.toggle('contrast', contrast || localStorage.getItem('flutter.mathhub.highContrast') === 'true');
         if (localStorage.getItem('flutter.mathhub.english') === 'true') {
@@ -232,7 +235,7 @@
     })();
   </script>
   <script src="model.js?v=1041"></script>
-  <script src="flutter_bootstrap.js?v=1041" async></script>
+  <script src="flutter_bootstrap.js?v=1043" async></script>
 </body>
 </html>
 
