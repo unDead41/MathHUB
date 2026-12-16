@@ -124,8 +124,9 @@
     }
 
     @keyframes revolve { to { transform: rotate(360deg); } }
+    #splash[data-motion="reduced"] .orbit { animation: none; }
     @media (prefers-reduced-motion: reduce) {
-      #splash .orbit { animation: none; }
+      #splash:not([data-motion="full"]) .orbit { animation: none; }
     }
     #splash.contrast { background: var(--paper); }
     #splash.contrast::before, #splash.contrast .graph, #splash.contrast .accents {
@@ -203,6 +204,7 @@
       splash.classList.toggle('contrast', contrast);
       try {
         // Match LearningStore's SharedPreferences before Flutter is ready.
+        splash.dataset.motion = JSON.parse(localStorage.getItem('flutter.mathhub.motion')) || 'system';
         splash.classList.toggle('dark', localStorage.getItem('flutter.mathhub.dark') === 'true');
         splash.classList.toggle('contrast', contrast || localStorage.getItem('flutter.mathhub.highContrast') === 'true');
         if (localStorage.getItem('flutter.mathhub.english') === 'true') {
@@ -219,7 +221,8 @@
       window.addEventListener('flutter-first-frame', () => {
         clearTimeout(slowLoad);
         splash.inert = true;
-        if (matchMedia('(prefers-reduced-motion: reduce)').matches || !splash.animate) {
+        const mode = splash.dataset.motion;
+        if (mode === 'reduced' || (mode !== 'full' && matchMedia('(prefers-reduced-motion: reduce)').matches) || !splash.animate) {
           splash.remove();
           return;
         }
@@ -228,8 +231,8 @@
       }, {once: true});
     })();
   </script>
-  <script src="model.js"></script>
-  <script src="flutter_bootstrap.js" async></script>
+  <script src="model.js?v=1041"></script>
+  <script src="flutter_bootstrap.js?v=1041" async></script>
 </body>
 </html>
 

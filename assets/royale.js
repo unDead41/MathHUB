@@ -1220,15 +1220,14 @@ code {
 }
 .score svg { width: 1.16em; height: 1.16em; fill: #ffc229; stroke: #7f4600; }
 .step .score { font-size: 3.6cqw; }
-@media (prefers-reduced-motion: no-preference) {
-  :host(:not([reduce])) .place {
-    animation: step-up 520ms cubic-bezier(.18, .9, .25, 1.16) backwards;
-  }
-  :host(:not([reduce])) .place-2 { animation-delay: 100ms; }
-  :host(:not([reduce])) .place-1 { animation-delay: 240ms; }
-  :host(:not([reduce])) .stars { animation: sparkle 500ms 580ms backwards; }
-  :host(:not([reduce])) .ceremony h1 { animation: unfurl 450ms backwards; }
+/* Flutter resolves the device preference and the in-app setting together. */
+:host(:not([reduce])) .place {
+  animation: step-up 520ms cubic-bezier(.18, .9, .25, 1.16) backwards;
 }
+:host(:not([reduce])) .place-2 { animation-delay: 100ms; }
+:host(:not([reduce])) .place-1 { animation-delay: 240ms; }
+:host(:not([reduce])) .stars { animation: sparkle 500ms 580ms backwards; }
+:host(:not([reduce])) .ceremony h1 { animation: unfurl 450ms backwards; }
 @keyframes step-up { from { transform: translateY(100%); } }
 @keyframes sparkle {
   from { opacity: 0; transform: scale(.35); }
