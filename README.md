@@ -18,6 +18,20 @@ Teroka kebarangkalian mudah dalam Bahasa Melayu atau Inggeris. Mulakan dengan em
 
 Mod tetamu menyimpan kemajuan dalam pelayar semasa. Gunakan pelayar yang menyokong WebGL 2 untuk paparan 3D.
 
+## Mula dengan ChatGPT
+
+1. **[Muat turun ZIP projek Flutter](https://github.com/unDead41/MathHUB/archive/refs/heads/source.zip)** dan ekstrak. Cari `CHATGPT.txt` di sebelah `pubspec.yaml`. Butang **Code** pada cabang `main` memberi fail laman web.
+2. Lampirkan ZIP projek dalam ChatGPT jika disokong, atau buka folder projek dalam Codex. Salin mesej ini.
+
+```text
+Baca CHATGPT.txt, README.md dan docs/SETUP.md dalam projek MathHUB ini.
+Bantu saya jalankan kod sedia ada dalam Chrome sebagai tetamu.
+Terangkan dalam BM langkah demi langkah mengikut sistem operasi saya.
+Jika anda tidak boleh membaca ZIP, minta fail yang diperlukan.
+```
+
+3. Jika ZIP tidak dapat dibaca, salin [arahan penuh untuk ChatGPT](https://raw.githubusercontent.com/unDead41/MathHUB/source/CHATGPT.txt) dan lampirkan [panduan setup](https://github.com/unDead41/MathHUB/blob/source/docs/SETUP.md) dan [pubspec.yaml](https://github.com/unDead41/MathHUB/blob/source/pubspec.yaml) daripada folder tadi. Simpan kata laluan, kunci dan maklumat murid di luar chat.
+
 ## Pembangunan
 
 Cabang [source](https://github.com/unDead41/MathHUB/tree/source) mengandungi [kod aplikasi](https://github.com/unDead41/MathHUB/tree/source/lib), [migrasi SQL dan fungsi pelayan](https://github.com/unDead41/MathHUB/tree/source/supabase), [binaan Android](https://github.com/unDead41/MathHUB/tree/source/tool/android), [ujian](https://github.com/unDead41/MathHUB/tree/source/test) dan [skill Codex](https://github.com/unDead41/MathHUB/blob/source/.agents/skills/mathhub/SKILL.md). Cabang `main` digunakan untuk GitHub Pages.
