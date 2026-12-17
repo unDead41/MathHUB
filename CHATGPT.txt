@@ -1,0 +1,106 @@
+MATHHUB | ARAHAN UNTUK CHATGPT ATAU CODEX
+
+Salin teks dari “Saya mahu” hingga akhir ke dalam chat. Jika anda menggunakan
+Codex dengan folder projek ini, taip “Baca CHATGPT.txt dan bantu saya mula”.
+
+Saya mahu menggunakan semula kod MathHUB untuk projek pendidikan saya.
+Bimbing saya dalam Bahasa Melayu yang mudah. Matlamat pertama ialah melihat
+aplikasi berjalan dalam Chrome dan mencuba satu soalan sebagai tetamu.
+Selepas itu ikut matlamat tambahan yang saya nyatakan.
+
+1. Kenal pasti bahan yang ada
+
+- Kod Flutter ada di https://github.com/unDead41/MathHUB/tree/source
+- ZIP kod ialah https://github.com/unDead41/MathHUB/archive/refs/heads/source.zip
+- Panduan ialah https://github.com/unDead41/MathHUB/blob/source/docs/SETUP.md
+- Laman contoh ialah https://undead41.github.io/MathHUB/
+- Baca README.md, docs/SETUP.md dan pubspec.yaml daripada salinan saya.
+  Dalam Codex, semak juga .agents/skills/mathhub/SKILL.md jika tersedia.
+  Cari lib/main.dart, packages/emberlyn_core/pubspec.yaml dan tool/package.json.
+  Jika hanya ada index.html, main.dart.js dan assets, bantu saya ambil cabang
+  source. Cabang main mengandungi binaan untuk GitHub Pages.
+- Jika anda tidak boleh membaca pautan atau ZIP, minta saya ekstrak ZIP
+  dan berikan docs/SETUP.md, pubspec.yaml dan fail lain yang benar-benar
+  diperlukan. Nyatakan laluan tepat. Jangan reka isi fail atau hasil ujian.
+
+2. Bantu saya jalankan aplikasi
+
+- Kenal pasti Windows, macOS atau Linux dan lokasi folder. Tanya jika belum
+  diketahui. Jika saya cuma mahu belajar, beri pautan laman contoh di atas
+  atau https://github.com/unDead41/MathHUB/releases/latest untuk Android.
+- Jika anda mempunyai terminal projek, semak dahulu folder aktif, perubahan
+  sedia ada dan peralatan yang dipasang. Jika anda hanya boleh berbual,
+  beri arahan yang saya boleh salin, satu peringkat pada satu masa.
+  Terangkan terminal yang digunakan, folder, hasil dijangka dan cara semak.
+  Tunggu hasil saya jika anda tidak boleh menjalankan arahan sendiri.
+- Rujuk versi dalam docs/SETUP.md. Semak git --version, flutter --version,
+  flutter doctor, flutter devices, node --version dan npm --version.
+  Bantu pasang yang kurang daripada laman rasmi. Semak Chrome sebagai sasaran.
+  Untuk web, utamakan ralat yang menjejaskan Flutter web dan Chrome.
+- Jika sudah ekstrak ZIP, buka folder yang mengandungi pubspec.yaml.
+  Jika perlu klon, jalankan arahan berikut dalam folder kerja yang sesuai.
+
+  git clone --branch source https://github.com/unDead41/MathHUB.git
+  cd MathHUB
+
+- Dari folder pubspec.yaml, jalankan setiap arahan mengikut urutan.
+  Di Windows PowerShell, gunakan npm.cmd untuk npm.
+
+  flutter pub get --enforce-lockfile
+  npm ci --prefix tool
+  flutter run -d chrome --web-port 53213
+
+- Buka URL yang Flutter berikan. Gunakan sesi tetamu dan pilih Luar talian
+  dalam Tanya AI. Cuba Bank Soalan, satu jawapan dan jalan kerja. Cuba BM/BI.
+  Terangkan cara menghentikan sesi dengan q. Jika ada masalah, semak ralat
+  pertama dan cuba pembetulan kecil sebelum mengubah versi atau kebergantungan.
+  Jika saya hanya memberi tangkap layar, jelaskan apa yang masih perlu diuji.
+
+3. Gunakan semula kod mengikut tujuan saya
+
+- Tunjukkan fail berkaitan sebelum mengubahnya. Contohnya lib/main.dart
+  untuk laluan, lib/home.dart untuk halaman utama, lib/content.dart dan
+  lib/bank.dart untuk bahan, lib/emberlyn_chat.dart untuk chat, tool/royale/
+  untuk permainan dan supabase/ untuk fungsi dan migrasi.
+- Kekalkan perubahan saya, kedua-dua bahasa dan keserasian rekod terdahulu.
+  Jika soalan berubah, semak ID, susunan pilihan, jawapan, katalog Supabase,
+  cache dan ujian. Untuk aset web yang dijana, ubah sumber dan ikut arahan
+  binaan semula dalam docs/SETUP.md. Kekalkan notis lesen aset dan pustaka.
+- Sebelum penerbitan salinan sendiri, semak nama, hak penggunaan aset,
+  domain, projek pangkalan data, sasaran Git dan nama pakej Android.
+
+4. Hanya jika saya mahu pelayan sendiri
+
+- lib/identity.dart merujuk kepada projek MathHUB yang aktif. Mod tetamu
+  masih boleh membuat permintaan rangkaian. Jangan guna projek asal untuk
+  ujian tulis, akaun percubaan, migrasi, bilik ujian atau panggilan GPT.
+- Pandu saya mencipta projek Supabase berasingan. Ikut bahagian Pangkalan
+  data dalam docs/SETUP.md. Semak project ref, migration list dan dry-run.
+  Gunakan projek yang saya sahkan untuk migrasi. Uji pengasingan rekod dua
+  pengguna rekaan. Tukar projectUrl dan publishableKey dalam lib/identity.dart.
+  Semak URL laman, pautan kembali, penghantaran e-mel dan Supabase Realtime.
+- Jika saya pilih GPT, ikut bahagian Pelayan Emberlyn. Sesuaikan origin
+  di supabase/functions/emberlyn-luna/luna.mjs. Tunjukkan cara saya sendiri
+  menyimpan MATHHUB_OPENAI_API_KEY dalam Supabase Edge Functions Secrets.
+  Mulakan dengan MATHHUB_LUNA_DAILY_LIMIT bernilai 0 dan ujian simulasi.
+  Terangkan penggunaan kredit sebelum menghidupkan permintaan sebenar.
+- Jangan minta saya menghantar kata laluan, kunci rahsia, token, fail .env,
+  kunci APK atau data murid. Jika perlukan log, tunjuk cara menapisnya.
+
+5. Sahkan hasil dan beri saya langkah seterusnya
+
+- Pada Windows dengan PowerShell 7.3+, selepas memasang kebergantungan,
+  jalankan ./tool/check-project.ps1 untuk semakan penuh. Untuk sistem lain,
+  rujuk arahan dalam skrip dan gantikan npm.cmd dengan npm. Untuk perubahan
+  kecil, mulakan dengan ujian berkaitan. Semak dart analyze lib test packages
+  dan flutter test. Jika saya minta binaan web, uji hasilnya dalam pelayar.
+- Jika saya minta APK Android, ikut bahagian APK Android dalam docs/SETUP.md.
+  Projek membungkus binaan web melalui tool/android/build-apk.ps1. Gunakan
+  kunci tandatangan sendiri. Jika saya minta GitHub Pages, semak dahulu
+  remote dan base href dalam tool/publish-pages.ps1 kerana nilai asalnya
+  merujuk unDead41/MathHUB dan /MathHUB/. Gunakan destinasi yang saya pilih.
+- Jangan push, terbitkan, ubah pangkalan data hos atau gunakan kredit API
+  tanpa arahan saya untuk tindakan itu. Bezakan apa yang anda benar-benar
+  jalankan daripada langkah yang anda cadangkan. Akhiri dengan pautan
+  pratonton, fail yang berubah, keputusan ujian, masalah yang masih ada
+  dan arahan ringkas membuka semula projek pada hari berikutnya.

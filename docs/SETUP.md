@@ -2,11 +2,13 @@
 
 [Web](https://undead41.github.io/MathHUB/) · [APK](https://github.com/unDead41/MathHUB/releases/latest) · [Kod sumber](https://github.com/unDead41/MathHUB/tree/source) · [Muat turun ZIP kod](https://github.com/unDead41/MathHUB/archive/refs/heads/source.zip)
 
+**Pertama kali guna ChatGPT untuk setup?** Buka [arahan yang boleh disalin](../CHATGPT.txt). Jika sudah memuat turun ZIP kod, ekstrak dan buka terminal dalam folder yang mengandungi `pubspec.yaml`. Langkau `git clone` dan `Set-Location MathHUB` di bawah. Mulakan dengan `flutter doctor`.
+
 Satu repositori mempunyai dua cabang. Buat perubahan di `source`. GitHub Pages membaca fail web di akar `main`. Kedua-dua cabang mempunyai sejarah berasingan. ZIP automatik dalam keluaran Android v1.04.5 menggunakan commit laman web. Gunakan pautan ZIP kod di atas untuk mendapatkan projek Flutter.
 
 ## Mula di komputer baharu
 
-Contoh menggunakan Windows, PowerShell 7.3+, Git, Flutter 3.47.9 dengan Dart 3.13.2 atau lebih baharu, Node.js 24 bersama npm dan Python 3. Jalankan arahan dari akar projek. Di macOS atau Linux gunakan `npm` untuk arahan npm individu.
+Contoh menggunakan Windows, [PowerShell 7.3+](https://learn.microsoft.com/powershell/scripting/install/installing-powershell-on-windows), [Git](https://git-scm.com/downloads), [Flutter 3.47.9](https://docs.flutter.dev/install) dengan Dart 3.13.2 atau lebih baharu, [Node.js 24 bersama npm](https://nodejs.org/en/download) dan Chrome. [Python 3](https://www.python.org/downloads/) digunakan untuk pratonton HTTP di bawah. Jalankan arahan dari akar projek. Di macOS atau Linux gunakan `npm` untuk arahan npm individu.
 
 ```powershell
 git clone --branch source https://github.com/unDead41/MathHUB.git
@@ -16,6 +18,16 @@ flutter pub get --enforce-lockfile
 npm.cmd ci --prefix tool
 flutter run -d chrome --web-port 53213
 ```
+
+Biarkan terminal itu terbuka. Di Chrome, pilih **Bank Soalan**, jawab satu soalan dan semak jalan kerja. Cuba **Tanya AI → Luar talian**. Tekan `q` dalam terminal untuk menamatkan sesi Flutter. Jika port digunakan, pilih port kosong dan ikut URL yang dipaparkan Flutter.
+
+| Jika ini berlaku | Tindakan |
+| --- | --- |
+| Terminal tidak mengenali `flutter` | Pastikan folder `bin` SDK Flutter ada dalam PATH. Buka terminal baharu dan cuba `flutter --version`. |
+| `pubspec.yaml` atau `packages/emberlyn_core` hilang | Semak folder selepas ekstrak. Muat turun ZIP cabang `source` yang lengkap. |
+| `flutter pub get --enforce-lockfile` gagal | Semak versi Dart dan Flutter serta mesej rangkaian. Kekalkan `pubspec.lock` semasa menyiasat. |
+| Chrome tidak muncul dalam `flutter devices` | Semak pemasangan Chrome. Cuba `flutter run -d web-server --web-hostname 127.0.0.1 --web-port 53213` dan buka URL dalam pelayar. |
+| Skrip PowerShell memerlukan versi 7.3 | Buka `pwsh` dan semak `$PSVersionTable.PSVersion`. Arahan Flutter individu juga boleh dijalankan terus. |
 
 Untuk pratonton melalui pelayan HTTP tempatan yang hanya boleh dicapai dari komputer sendiri, hentikan proses sebelumnya dengan Ctrl+C dan jalankan arahan berikut.
 

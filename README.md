@@ -2,9 +2,28 @@
 
 [Buka MathHUB](https://undead41.github.io/MathHUB/) · [APK Android](https://github.com/unDead41/MathHUB/releases/latest) · [Panduan setup lengkap](docs/SETUP.md) · [Skill Codex MathHUB](.agents/skills/mathhub/SKILL.md)
 
-Untuk pemasangan pertama, ikut [panduan kod, pangkalan data dan pelayan](docs/SETUP.md). Panduan itu juga menerangkan cara membina APK bertandatangan dan menguji sistem sebelum penerbitan. Repositori ini menyimpan kod, aset dan migrasi SQL. Data akaun sebenar dan kunci pelayan kekal dalam persekitaran masing-masing.
-
 Aplikasi pembelajaran Matematik KSSM untuk web. Kandungan semasa meliputi Tingkatan 2, Bab 13, Kebarangkalian Mudah. Label antara muka dan bahan pembelajaran tersedia dalam Bahasa Melayu dan Inggeris.
+
+**Nak guna untuk belajar?** Buka [MathHUB](https://undead41.github.io/MathHUB/) sebagai tetamu. Pada Android 8.0 ke atas, anda juga boleh pasang fail `.apk` daripada [Releases](https://github.com/unDead41/MathHUB/releases/latest). Kemajuan tetamu dalam pelayar dan APK disimpan berasingan.
+
+## Mula dengan ChatGPT
+
+1. [Muat turun ZIP kod sumber](https://github.com/unDead41/MathHUB/archive/refs/heads/source.zip) dan ekstrak. Buka folder yang mengandungi `pubspec.yaml`, `lib` dan [CHATGPT.txt](CHATGPT.txt). ZIP automatik dalam keluaran APK v1.04.5 mengandungi binaan web.
+2. **ChatGPT** — lampirkan ZIP kod jika disokong. **Codex** — buka folder yang diekstrak. Salin arahan di bawah dan ubah baris terakhir jika perlu.
+
+```text
+Baca CHATGPT.txt, README.md dan docs/SETUP.md dalam projek MathHUB ini.
+Bantu saya jalankan kod sedia ada dalam Chrome sebagai tetamu.
+Ikut sistem operasi saya. Terangkan dalam BM dan semak hasil setiap langkah.
+Jika fail tidak boleh dibaca, beritahu fail tepat yang perlu saya lampirkan.
+Selepas berjaya, tunjukkan di mana saya boleh mengubah kandungan kuiz.
+```
+
+3. Jika ZIP tidak boleh dibuka dalam chat, tampal [teks arahan penuh](https://raw.githubusercontent.com/unDead41/MathHUB/source/CHATGPT.txt) dan lampirkan [panduan setup](docs/SETUP.md) serta [pubspec.yaml](pubspec.yaml). Kongsi fail kod berkaitan apabila diperlukan. Jangan sertakan data murid atau kunci rahsia.
+
+**Tanda berjaya** — halaman utama dibuka, anda boleh jawab satu soalan di Bank Soalan dan semak jalan kerja. Untuk ujian pertama, pilih **Luar talian** dalam Tanya AI. Anda tidak perlu menyediakan kunci OpenAI untuk langkah ini.
+
+Untuk [pangkalan data sendiri](docs/SETUP.md#pangkalan-data), [Emberlyn dalam talian](docs/SETUP.md#pelayan-emberlyn), [Royale](docs/SETUP.md#pelayan-royale) atau [binaan APK](docs/SETUP.md#apk-android), ikut bahagian yang berkaitan. Salinan kod asal menunjuk ke perkhidmatan MathHUB. Tukar sambungan kepada projek ujian sendiri sebelum menguji akaun atau operasi pelayan.
 
 ## Kandungan dan sumber
 
