@@ -1,0 +1,4 @@
+interface:
+  display_name: "MathHUB"
+  short_description: "Setup, test and release MathHUB web and Android"
+  default_prompt: "Use $mathhub to audit the project, run relevant tests and prepare a release for review."

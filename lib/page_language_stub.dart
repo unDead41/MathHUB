@@ -1,0 +1,1 @@
+void setPageLanguage(bool english) {}

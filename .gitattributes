@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.png binary
+*.ttf binary
+web/model.js -text -diff
+web/assets/*-LICENSE.txt -text whitespace=-blank-at-eof,cr-at-eol

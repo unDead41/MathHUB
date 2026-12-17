@@ -1,0 +1,10 @@
+name: emberlyn_core
+description: Project-scoped Emberlyn sessions, memory and bilingual knowledge plugins.
+version: 0.3.1
+publish_to: none
+environment:
+  sdk: ^3.13.2
+dependencies:
+  crypto: 3.0.7
+dev_dependencies:
+  test: 1.31.1

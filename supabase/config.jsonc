@@ -1,0 +1,29 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "mathhub",
+  "api": {
+    "enabled": true,
+    "port": 54321,
+    "schemas": ["public"],
+    "extra_search_path": ["public", "extensions"]
+  },
+  "db": {
+    "port": 54322,
+    "major_version": 17,
+    "seed": { "enabled": false }
+  },
+  "realtime": { "enabled": true },
+  "auth": {
+    "enabled": true,
+    "site_url": "http://127.0.0.1:53213/",
+    "additional_redirect_urls": ["http://localhost:53213/"]
+  },
+  "functions": {
+    // Guest chat checks the project publishable key and origin in luna.mjs.
+    "emberlyn-luna": {
+      "enabled": true,
+      "verify_jwt": false,
+      "entrypoint": "./functions/emberlyn-luna/index.ts"
+    }
+  }
+}

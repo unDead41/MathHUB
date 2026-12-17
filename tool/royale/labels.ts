@@ -1,0 +1,30 @@
+const labels: Record<string, string> = {
+  'GARISAN PENAMAT': 'FINISH',
+  'GARISAN MULA': 'START',
+  SELAMAT: 'SAFE',
+  'Laluan Kiri': 'Left lane',
+  'Laluan Tengah': 'Middle lane',
+  'Laluan Kanan': 'Right lane',
+  'Zon Biru': 'Blue zone',
+  'Zon Merah': 'Red zone',
+  'Zon Kuning': 'Yellow zone',
+  'Zon Hijau': 'Green zone',
+  AWAS: 'CAUTION',
+  'PELUANG LASER': 'LASER RISK',
+  'PUTAR!': 'SPIN!',
+  'MESIN A': 'MACHINE A',
+  'MESIN B': 'MACHINE B',
+  'MESIN C': 'MACHINE C',
+  'SELAMAT!': 'SAFE!',
+  'PERISAI AKTIF!': 'SHIELD ON!',
+  'LAYAK KE PUSINGAN 2!': 'ROUND 2 UNLOCKED!',
+  'PERISAI SELAMATKAN!': 'SHIELD SAVED YOU!',
+  'PERISAI TANGKIS LASER!': 'LASER BLOCKED!',
+  'PERISAI ELAK BOM!': 'BOMB BLOCKED!',
+  'PENING!': 'DIZZY!',
+  '+1 MAHKOTA!': '+1 CROWN!',
+  'Garisan Tengah': 'Centre line',
+};
+export function translate(s: string, english: boolean) {
+  return english ? (labels[s] ?? s) : s;
+}

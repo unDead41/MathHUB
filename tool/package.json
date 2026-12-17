@@ -1,0 +1,25 @@
+{
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.3",
+    "esbuild": "0.28.2",
+    "jsqr": "1.4.0",
+    "qrcode-generator": "2.0.4",
+    "three": "0.187.0"
+  },
+  "scripts": {
+    "build:royale": "esbuild royale/arena.ts --bundle --minify --loader:.css=text --outfile=../web/assets/royale.js",
+    "build:scanner": "esbuild node_modules/jsqr/dist/jsQR.js --minify --outfile=../web/assets/royale-scanner.js",
+    "test:royale": "node test_royale.mjs",
+    "test:royale:rtc": "node test_royale_rtc.mjs",
+    "test:royale:turn": "node test_royale_turn.mjs",
+    "test:royale:room": "node test_royale_room.mjs",
+    "test:royale:qr": "node test_royale_qr.mjs",
+    "build": "esbuild model.js --bundle --minify --outfile=../web/model.js",
+    "test": "node test_database.mjs"
+  },
+  "devDependencies": {
+    "playwright": "1.66.0",
+    "pngjs": "7.0.0",
+    "ws": "8.23.3"
+  }
+}
